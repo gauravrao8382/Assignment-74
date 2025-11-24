@@ -19,7 +19,7 @@ function callLoginApi(values,bag) {
       bag.props.setUser(user)
       
     })
-    .catch((err) => {
+    .catch(() => {
       console.log("Invalid Credentials");
     });
 }

@@ -5,7 +5,7 @@ export default function CartRow(props) {
   const quantity = props.quantity;
   const subtotal = (item.price * quantity).toFixed(2);
 
-  function handleRemove(event) {
+  function handleRemove() {
     props.onRemove(item.id);
   }
 

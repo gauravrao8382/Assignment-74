@@ -22,7 +22,7 @@ export default function CartPage({ cart, onRemove, onUpdate }) {
       setTotal(totalValue);
       setLoading(false);
     })
-  },[cart]);
+  },[cart, productIds]);
 
   if(loading){
     return <Loading />
