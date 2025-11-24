@@ -17,7 +17,7 @@ export default function CartList({ cart, onRemove, onUpdate }) {
         setItems(products);
       });
     },
-    [cart]
+    [cart, productIds]
   );
 
   function handleQuantityChange(productId, newValue) {

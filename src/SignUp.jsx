@@ -18,7 +18,7 @@ function callSignUpApi(values, bag) {
       const { user, token } = res.data;
       localStorage.setItem("token", token);
       bag.props.setUser(user);
-    }).catch((err) => {
+    }).catch(() => {
       console.log("Invalid Credentials");
     });
 }

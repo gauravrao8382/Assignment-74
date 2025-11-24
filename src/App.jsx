@@ -37,7 +37,7 @@ export default function App() {
     } else {
       setLoading(false);
     }
-  }, []);
+  }, [token]);
 
   const updateCart = (newCart) => {
     setCart(newCart);

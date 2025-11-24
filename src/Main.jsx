@@ -25,7 +25,7 @@ export default function Main() {
       .catch(function () {
         setLoading(false);
       });
-  }, []);
+  }, [query]);
 
   function handleQueryChange(event){
     setQuery(event.target.value);
